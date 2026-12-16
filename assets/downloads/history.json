@@ -722,7 +722,12 @@
       "date": "2026-12-15",
       "downloads": 973,
       "kind": "observed"
+    },
+    {
+      "date": "2026-12-16",
+      "downloads": 973,
+      "kind": "observed"
     }
   ],
-  "updated_at": "2026-12-15T02:01:03Z"
+  "updated_at": "2026-12-16T02:26:31Z"
 }
