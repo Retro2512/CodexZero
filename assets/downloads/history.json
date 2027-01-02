@@ -807,7 +807,12 @@
       "date": "2027-01-01",
       "downloads": 987,
       "kind": "observed"
+    },
+    {
+      "date": "2027-01-02",
+      "downloads": 988,
+      "kind": "observed"
     }
   ],
-  "updated_at": "2027-01-01T15:05:11Z"
+  "updated_at": "2027-01-02T13:51:29Z"
 }
